@@ -1,6 +1,6 @@
 # Mighty Markdown website
 
-Public product website, support guide, and privacy policy. The macOS app source is maintained separately.
+Public product website, support guide, and privacy policy. The app source is maintained separately.
 
 Hosted at https://mightymarkdown.chrominsky.dev/ using GitHub Pages.
 
@@ -21,7 +21,7 @@ Check before publishing: `python3 scripts/check_site.py` (metadata, links, ancho
 
 Publish: repository Settings > Pages, deploy from the `main` branch, root directory.
 
-The app is available on the [Mac App Store](https://apps.apple.com/app/id6825073540?mt=12) worldwide.
+The app is available on the [App Store](https://apps.apple.com/app/id6825073540) for Mac, iPhone and iPad worldwide.
 
 ## Support and community
 
