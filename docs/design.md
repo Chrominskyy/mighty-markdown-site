@@ -7,7 +7,7 @@ Editorial static site: a reading room rather than a product page. Three pages (`
 - Light "paper" scheme by default, dark scheme through `prefers-color-scheme`. Tokens are CSS custom properties at the top of `site.css`.
 - Accent: the violet of the app's mode control and Markdown highlighting (`--accent`). Text meets 4.5:1 contrast in both schemes.
 - Type: Newsreader (variable `opsz`, `wght`, italic) for everything that reads; Fragment Mono for labels, UI names, keys and Markdown syntax.
-- Signature: headings show their Markdown syntax (`#`, `##`, `*`) in the accent color, as if the page were its own source. The hero uses real screenshots with a Read / Edit / Split control that mirrors the app; without JavaScript the Split screenshot is shown.
+- Signature: headings show their Markdown syntax (`#`, `##`, `*`) in the accent color, as if the page were its own source. The hero shows an interactive, editable preview of the Mac app (`assets/preview.js`: outline, minimap, Read / Edit / Split); without JavaScript the Split screenshot is shown.
 - Background: faint ruled lines and, on wide screens, a margin line, like a notebook page.
 - Motion: one staggered load sequence in the hero and a short cross-fade when switching modes, both off under `prefers-reduced-motion`.
 
